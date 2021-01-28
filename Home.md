@@ -1,6 +1,6 @@
 #gng.cfg 
 
-`gw` script will automatically parse this configuration file if you add a file in `project_root/gradle/gng.cfg`. For example,
+`gw` script will automatically find `GRADLE_OPTS` configuration in `project_root/gradle/gng.cfg`. For example, I use gwo_agent for some specific Gradle projects.
 
 ```
 ❯ cat gradle/gng.cfg
